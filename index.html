@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Asistencia IA</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #222; color: white; }
+        .contenedor { margin-top: 50px; }
+        img { border: 5px solid #00ff00; border-radius: 10px; width: 640px; height: 480px; }
+    </style>
+</head>
+<body>
+    <h1>📋 Control de Asistencia con IA</h1>
+    <p>Párate frente a la cámara para registrar tu entrada</p>
+    
+    <div class="contenedor">
+        <img src="{{ url_for('video_feed') }}" alt="Cámara en vivo">
+    </div>
+</body>
+</html>
